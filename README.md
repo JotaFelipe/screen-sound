@@ -34,6 +34,13 @@ O foco principal é compreender e aplicar corretamente os conceitos de **entidad
 
 ---
 
+João Felipe | Ciência da Computação 
+<br>
+<br>
+<a href="https://www.linkedin.com/in/jotafelpe/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
+
+---
+
 ## 🚀 Como Executar
 1. Clone este repositório:
    ```bash
